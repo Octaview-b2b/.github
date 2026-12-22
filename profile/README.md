@@ -2,10 +2,10 @@
 
 Octaview is a B2B SaaS platform designed to revolutionize the hiring process. It provides a comprehensive suite of tools for managing job listings, candidate applications, interviews, and more, all seamlessly integrated into your existing company website.
 
+
 ## Architecture Overview
 
-![Octaview Architecture](./profile/68747470733a2f2f6f637461766965772d646174612e73332e61702d736f7574682d312e616d617a6f6e6177732e636f6d2f696d616765732f6469616772616d2d6578706f72742d332d362d323032352d395f35335f30342d504d2e706e67.png)
-
+![Octaview Architecture](./68747470733a2f2f6f637461766965772d646174612e73332e61702d736f7574682d312e616d617a6f6e6177732e636f6d2f696d616765732f6469616772616d2d6578706f72742d332d362d323032352d395f35335f30342d504d2e706e67.png)
 
 ## Key Features:
 
