@@ -7,6 +7,26 @@ Octaview is a B2B SaaS platform designed to revolutionize the hiring process. It
 
 ![Octaview Architecture](./68747470733a2f2f6f637461766965772d646174612e73332e61702d736f7574682d312e616d617a6f6e6177732e636f6d2f696d616765732f6469616772616d2d6578706f72742d332d362d323032352d395f35335f30342d504d2e706e67.png)
 
+## Project Status & Security Considerations
+
+Octaview is an early personal project developed as part of my
+software engineering learning journey. It reflects my understanding
+of distributed systems, cloud infrastructure, real-time collaboration,
+and SaaS architecture at the time of development.
+
+The current implementation uses API key-based authentication for
+third-party website integration. I recognize the security limitations
+of exposing API keys in client-side applications.
+
+If revisiting this project today, I would redesign the authentication
+and authorization architecture using OAuth 2.0, OpenID Connect,
+short-lived access tokens, scoped permissions, and appropriate
+server-side credential management.
+
+This repository is preserved as a demonstration of my earlier
+engineering work and is not intended for production use in its
+current state.
+
 ## Key Features:
 
 - **Effortless Integration**: Embed Octaview's job application UI directly into your website using our easy-to-install npm package.
